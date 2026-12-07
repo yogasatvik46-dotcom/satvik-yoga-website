@@ -189,7 +189,7 @@ export default function YogaClassesGurgaonPage() {
         "@id": `${SITE}/#business`,
         name: "Satvik Yoga",
         url: SITE,
-        image: `${SITE}/images/yoga-studio-gurgaon-meditation-class.jpeg`,
+        image: `${SITE}/yoga-studio-gurgaon-meditation-class.jpeg`,
         description:
           "Yoga classes in Gurgaon: Hatha, Ashtanga, Prenatal Yoga, Pranayama, Meditation, corporate and personalized sessions.",
         areaServed: { "@type": "City", name: "Gurgaon" },
@@ -285,7 +285,7 @@ export default function YogaClassesGurgaonPage() {
             <div className="absolute -inset-3 rotate-2 rounded-[2rem] bg-[#F59E0B]/90" aria-hidden="true" />
             <div className="relative aspect-[4/3] overflow-hidden rounded-[1.75rem] shadow-2xl ring-4 ring-white/10">
               <Image
-                src="/images/yoga-studio-gurgaon-meditation-class.jpeg"
+                src="/yoga-studio-gurgaon-meditation-class.jpeg"
                 alt="Students practicing seated meditation in a group yoga class at Satvik Yoga studio in Gurgaon"
                 fill
                 priority
@@ -432,7 +432,7 @@ export default function YogaClassesGurgaonPage() {
         <div className="grid items-center gap-10 md:grid-cols-2">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl ring-4 ring-white">
             <Image
-              src="/images/rooftop-yoga-class-gurgaon.jpeg"
+              src="/rooftop-yoga-class-gurgaon.jpeg"
               alt="Students practicing yoga with blocks on a lantern-lit rooftop terrace during an evening Satvik Yoga class in Gurgaon"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
@@ -501,7 +501,7 @@ export default function YogaClassesGurgaonPage() {
           </div>
           <div className="relative mx-auto aspect-[3/4] w-full max-w-[320px] overflow-hidden rounded-3xl shadow-xl ring-4 ring-white">
             <Image
-              src="/images/personalized-yoga-session-gurgaon.jpg"
+              src="/personalized-yoga-session-gurgaon.jpg"
               alt="Woman practicing a side-angle yoga pose on a mat during a personalized yoga session"
               fill
               sizes="(min-width: 768px) 320px, 80vw"
