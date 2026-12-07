@@ -376,7 +376,7 @@ export default function HathaYogaGurgaonPage() {
           "Hatha Yoga can fit into the routine of working professionals who want to make time for movement, breathing and relaxation. A consistent practice can provide a structured break from a predominantly desk-based daily routine.",
           <>
             If you are looking for workplace yoga, you can also explore our
-            <a href="/corporate-yoga-gurgaon" className={`${linkClass} ml-1`}>
+            <a href="/corporate" className={`${linkClass} ml-1`}>
               Corporate Yoga Classes in Gurgaon
             </a>{" "}
             page for information about corporate and chair yoga.
