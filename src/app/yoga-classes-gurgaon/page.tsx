@@ -12,7 +12,7 @@ const LINKS = {
   hatha: "/hatha-yoga-gurgaon",
   ashtanga: "/ashtanga-yoga-gurgaon",
   prenatal: "/prenatal-yoga-gurgaon",
-  pranayama: "/pranayama-meditation-gurgaon",
+  pranayama: "/meditation-pranayama-gurgaon",
   corporate: "/corporate",
   contact: "/contact",
   blog: "/blog",
