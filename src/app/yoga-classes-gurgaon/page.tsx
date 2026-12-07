@@ -7,7 +7,7 @@ const WHATSAPP_NUMBER = "9992725545";
 const LINKS = {
   home: "/",
   about: "/about",
-  teacher: "/yoga-teacher",
+  teacher: "/best-yoga-teacher-gurgaon",
   sattvic: "/classes",
   hatha: "/hatha-yoga-gurgaon",
   ashtanga: "/ashtanga-yoga-gurgaon",
