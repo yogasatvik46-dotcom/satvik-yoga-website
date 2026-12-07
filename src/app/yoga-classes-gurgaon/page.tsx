@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     locale: "en_IN",
     images: [
       {
-        url: `${SITE}/images/yoga-studio-gurgaon-meditation-class.jpeg`,
+        url: `/yoga-studio-gurgaon-meditation-class.jpeg`,
         width: 1600,
         height: 1200,
         alt: "Group meditation class at Satvik Yoga studio in Gurgaon",
