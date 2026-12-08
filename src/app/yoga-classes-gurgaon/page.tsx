@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 
-const WHATSAPP_NUMBER = "9992725545";
+const WHATSAPP_NUMBER = "= +91 9992725545";
 
 const LINKS = {
   home: "/",
