@@ -234,7 +234,7 @@ const classTypes = [
     icon: Briefcase,
     title: "Online Yoga for Working Professionals",
     text: "Online yoga can provide working professionals with a convenient way to include movement, breathing and relaxation in a busy routine.",
-    href: "/corporate-yoga-gurgaon",
+    href: "/corporate",
     cta: "Explore Corporate Yoga",
   },
 ] as {
