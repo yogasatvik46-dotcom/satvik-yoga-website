@@ -3,7 +3,9 @@ import type { ReactNode } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
- ------------------------------------------------------------------ */
+/* ------------------------------------------------------------------ */
+/*  SETTINGS                                                           */
+/* ------------------------------------------------------------------ */
 const SITE = "https://www.satvikyog.co.in";
 const pageUrl = `${SITE}/yoga-classes-near-jharsa-gurgaon`;
 const whatsappNumber = "919992725545"; // country code + number, digits only
